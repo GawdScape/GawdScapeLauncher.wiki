@@ -12,4 +12,6 @@ Browse through the wiki for more information.
 
 If you encounter any issues please post them on the Issue Tracker [here](https://github.com/GawdScape/GawdScapeLauncher/issues).
 
+*Note: The launcher has only been tested on Windows 8. It should work on all operating systems, but it has not been tested with a Mac or Linux.
+
 *Important Note: GawdScape is in no way affiliated with Minecraft or Mojang. The GawdScape Launcher is a custom 3rd party launcher that was created by me.
