@@ -5,6 +5,7 @@ This is where the magic happens...
 Here you can change pretty much every aspect of launching Minecraft.
 
 Game Directory: The folder where your Minecraft worlds and data is saved.
+Memory to Allocate: A fancy slider that ranges from 512MB (Minimum to run Minecraft) to the max amount of RAM you can allocate to Java, I have 16GB of RAM so I can allocate 15.97GB to Minecraft.
 Show Log: Enable and disable to log. Effective after restart.
 Show News: Enable and disable the news, creates the Mini-Launcher (as seen below). Effective after restart.
 Close Log with Game: Close the log screen when Minecraft closes. Stays open by default.
