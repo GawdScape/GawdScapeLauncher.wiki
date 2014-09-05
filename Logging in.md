@@ -1,5 +1,5 @@
 # Logging in
-![Login Screen and Log](http://i60.tinypic.com/m52it.png)
+![Login Screen](http://i60.tinypic.com/m52it.png)
 
 When you first launch the launcher you will see this, the login screen and the log.
 You will need to login the same way as you would the official launcher, use your Minecraft username (e-mail address if account is migrated) and password.
