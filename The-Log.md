@@ -1,5 +1,5 @@
 # The GawdScape Log
-![The Log](http://i57.tinypic.com/qosn85.png)
+![The Log](http://i58.tinypic.com/kcypw4.png)
 
 The log screen looks very similar to Windows Command Prompt.
 I thought it was funny and looked cool. ;P
